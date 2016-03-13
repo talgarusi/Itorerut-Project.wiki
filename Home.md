@@ -18,7 +18,7 @@ Please visit our wiki for furthur project info:
 
 ### [User Manual](../../wiki/user-manual) (empty)
 
-### [Team Page](https://github.com/talgarusi/Itorerut-Project/wiki/Team
+### [Team Page](https://github.com/talgarusi/Itorerut-Project/wiki/Team)
 
 ### [Inception](../../wiki/Project-Inception-Planning-Page)
 
