@@ -13,7 +13,7 @@
 <img src="https://i.imgsafe.org/35e0003.jpg" alt="Moshe Nagadi" width="100" height="100">
 
 ## Team Diversity
-We are 5 man student ,2 religious ,our age is between 24- 29,living in different parts in Israel, using different operating systems.
+We are 5 man student, 2 religious, our age is between 24-29, living in different parts in Israel, using different operating systems.
 
 ## Client
 Itorerut organization.
