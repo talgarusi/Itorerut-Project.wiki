@@ -16,11 +16,11 @@ This project is developed as part of the requirements for a [software engineerin
 
 Please visit our wiki for furthur project info: 
 
-### [User Manual](../../wiki/user-manual) (empty)
+### [User Manual](../../Itorerut-Project/wiki/user-manual) (empty)
 
-### [Team Page](https://github.com/talgarusi/Itorerut-Project/wiki/Team)
+### [Team Page](.../.../Itorerut-Project/wiki/Team)
 
-### [Inception](../../wiki/Project-Inception-Planning-Page)
+### [Inception](../../Itorerut-Project/wiki/Project-Inception-Planning-Page)
 
 ### Project Documents
 - [Organization Facebook Page] (https://www.facebook.com/InJerusalem/?fref=ts)
