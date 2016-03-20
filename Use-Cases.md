@@ -37,13 +37,8 @@
 |Goal|Create or update volunteer profile and assign him to a specific tea| 
 |Scope and Level|VMS, main client|
 |Interested and interests|Human resource manager - make the assign process in a fast and simple way|
-|Description|The human resource manager will create a new volunteer profile in the system according to form details.
-He will Assign the volunteer to a specific team according to his requests.
--The system will send an automatic message to the team manager letting him know a new volunteer joined his team.
-- The team manager will contact the new volunteer via an email (or the phone), welcoming him and giving him more details.
-Read-All entities permitted: relevant team manager, human resource, chairman CEO, CFO or Governing Council will be able to view all volunteer's details.
-Update- All entities permitted: relevant team manager, human resource, chairman CEO, CFO or Governing Council will be able to edit all volunteer's profiles. 
 |Trigger| an E-mail received to the human resource manager about a new person that want to volunteer|
+|Description|The human resource manager will create a new volunteer profile in the system according to form details.<br/>He will Assign the volunteer to a specific team according to his requests.<br/>-The system will send an automatic message to the team manager letting him know a new volunteer joined his team.<br/>- The team manager will contact the new volunteer via an email (or the phone), welcoming him and giving him more details.<br/>Read-All entities permitted: relevant team manager, human resource, chairman CEO, CFO or Governing Council will be able to view all volunteer's details.<br/>Update- All entities permitted: relevant team manager, human resource, chairman CEO, CFO or Governing Council will be able to edit all volunteer's profiles.<br/>| 
 |Prerequisite|volunteer filling the joining form|
 |Conditions of Successful Finish|the volunteer profile is created and all relevant entities are updated| 
 |Conditions of Failure Finish|The profile not created|
