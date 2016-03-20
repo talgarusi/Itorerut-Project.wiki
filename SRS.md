@@ -36,21 +36,21 @@ The document also focus on the products requirements.
 
 ##2.Use Cases
      
- * [_**User Cases**_](https://github.com/tzuria/Shift-It-Easy/wiki/Use-Cases)             
+ * [_**User Cases**_](https://github.com/talgarusi/Itorerut-Project/wiki/Use-Cases)             
 
 ##3.User Stories
 
 
 | US# | Story | Description |
 |---|---------|-------------|
-| US1 | Create shift schedule with simple interface | As a shift manager that waste a lot of time on making shift schedules every two weeks I want a simple tool that will help me to organize the schedule shifts base on employees constraints|
-| US2 | Manager can add or remove employees | As a manager I have the ability to give permissions to a new employee or remove employee from the system if he's no longer part of the department|
-| US3 | See the previous schedules  | As a shift manager I want to have an access to the previous week schedule so I'll prevent one employee to get more shifts then the other crew members|
-| US4 | Make simple user interface for login page | As an employee and as a shift manager I want a friendly user interface when I log in|
-| US5 | Submit my constraints | As an employee having commitments, family and everyday errands I want to submit my constraints for next the two weeks so I can plan my own schedule|
-| US6 | Having easy access to my schedule from devices with Internet connection | As an employee having "Shift it easy" work as a web application, it would make my schedule accessible from everywhere where there is an internet access|
-| US7 | Make website with simple design | As an employee I want the application to be easy to figure and manage|
-| US8 | See the Biweekly shifts schedule on web application any time | As an employee I don't want to remember my shifts orally, I prefer to have an access to the schedule anytime if I wish to check|
+| US1 | Filling Joining Application Form. | In order to join "itorerut" movement one needs to fill an online form which is found on the movement's website. This form is sent automatically to human resource management to be handled. |
+| US2 | VMS Volunteer. | The system will be able to create/ read/ update volunteers.<br/>The data base will save the following fields:<br/>1) Email.<br/>2) First-Name.<br/>3) Last-Name.<br/>4) Phone-Numbers.<br/>5) Address -Neighborhood<br/>6) Age.<br/>7) Birthday.<br/>8) Anniversary day.<br/>9) Relationship status.<br/>10) Qualifications.<br/>11) Join-Date.<br/>12) Comments.<br/>13) Participate in teams.<br/>14) Status.<br/>16) Role<br/>Permissions: Human Resource Management. |
+| US3 | Alert Team Leaders to Update Volunteers details. | In order to maintain volunteers history and to enable drawing conclusions by statistical reports for example, the system will alert the team manager to update the volunteers details. |
+| US4 | Alert for shortage of volunteers. | As a part of the continuous and proper activity of movement and its management and  resource planning , In order to abstain shortage in volunteers,  the  system will alert management  and resource planning team when the number of volunteers  will reach a  predetermined point. |
+| US5 | VMS Events | The system will be able to create / read / update / delete events<br/>Fields:<br/>1) Location.<br/>2) time.<br/>3) Participants.<br/>4) Details.<br/>5) Event Creator.<br/>Permissions: Every volunteer in the movement is permitted to create / read / update / delete events. |
+| US6 | Volunteer Calendar. | The system will have a calendar that will contain all the movement's activities.<br/>There will be events that built in the calendar (such as: movement events, team meeting) the only people who may change the major events will be those with the permissions.<br/>All the volunteers could see the calendar and will be able to update it for their own purposes, but they cannot overwrite a major event.<br/>In terms of permissions the "stability" of the events will be set by the user rank. E.g. The team manager will set the team meeting and the volunteer won't be able to re-schedule it or re-write it. |
+| US7 | VMS Tasks. | The system will be able to create/ read/ update/ delete tasks.<br/>Fields:<br/>1) Project.<br/>2) Details.<br/>3) Due date.<br/>4) Assigning person.<br/>5) Priority.<br/>6) done?<br/><br/>Every volunteer has a task list which includes sub lists, one for each project he participates.<br/>Permissions: Every volunteer has a task list which includes sub lists, one for each project he participates.<br/>Every volunteer is permitted to add/ read/update/create tasks. The volunteer's manager is also permitted to add for his subjects. |
+| US8 | Tasks presentation. | The system will present all task lists belong to a specific volunteer.<br/>The system will also permit team managers to view their team member's task list. |
 
 ##4.Environmental requirements
 4.1 - Hardware requirements: 
@@ -63,22 +63,4 @@ The software will use the google login service. When the employees will enter th
 
 4.3 - User interface - Prototype: 
 
-Login page:
-
-![] (http://s8.postimg.org/i8moh42md/image.jpg)
-
-Employee's home page:
-
-![] (http://s8.postimg.org/rug8xets5/image.jpg)
-
-Employee's constraints input page:
-
-![] (http://s8.postimg.org/5xtpx1glh/image.jpg)
-
-Manager home page:
-
-![] (http://i62.tinypic.com/dfamaw.png)
-
-Crew assignment page:
-
-![] (http://s8.postimg.org/570zr9e85/image.jpg)
+Coming soon !
