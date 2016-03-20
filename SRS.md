@@ -55,7 +55,7 @@ The document also focus on the products requirements.
 ##4. Environmental requirements
 4.1 - Hardware requirements: 
 
-The software requires a computer and an Internet connection works.
+The software requires a computer and an Internet connection works and also a server.
 
 4.2 - Software requirements: 
 
