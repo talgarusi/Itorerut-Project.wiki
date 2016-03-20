@@ -31,20 +31,24 @@
 |Extensions (Errors)|None.|
 |Alternative Scenarios|None.|
 
-|Scenario Name| UC2. Organize Shifts Schedule|
+|Scenario Name| UC2. Volunteer|
 |---|---------|
-|Main player|"Shifts manager"|
-|Goal|Make schedule consider on the employees constrains| 
-|Scope and Level|Shifts schedule, main client|
-|Interested and interests|Shifts manager - make the schedule in a fast and simple way|
-|Description|Shifts manager on his home page can see the next 2 weeks schedule table, on each shift cell there will be the names of the crew members that assigned to the specific shift. Click on the shift cell will take the manager to the shift page, there will be a list of the employees and their names will be painted according to their constrains, according to that, the manager will assign the right employees in the way he decide| 
-|Trigger| The shift manager would like to make the schedule as fast as possible and make the employees as satisfied as possible|
-|Prerequisite|Employee loged in to the system|
-|Conditions of Successful Finish|Shifts manager succeed to take into account most of the employees constraints| 
-|Conditions of Failure Finish|Shifts manager fails to take into account most of the employees constraints|
-|Significant Scenario Success|1. Shifts manager log in with a username and password.|
-||2. Shifts manager reaches the Bi-weekly shift schedule of the current and next week.|
-||3. Shifts manager can add a new employee that was hired, or by pressing on a slot, he will get to a new page where he can organize the day shifts considering employees constraints.|
-||4. Shifts manager can save Bi-weekly shift schedule without sending it to the employees and he can send the organized schedule for the next 2 weeks after the deadline of employees submition is over, that the Employees will see it. |
+|Main player|"Human resource manager"|
+|Goal|Create or update volunteer profile and assign him to a specific tea| 
+|Scope and Level|VMS, main client|
+|Interested and interests|Human resource manager - make the assign process in a fast and simple way|
+|Description|The human resource manager will create a new volunteer profile in the system according to form details.
+He will Assign the volunteer to a specific team according to his requests.
+-The system will send an automatic message to the team manager letting him know a new volunteer joined his team.
+- The team manager will contact the new volunteer via an email (or the phone), welcoming him and giving him more details.
+Read-All entities permitted: relevant team manager, human resource, chairman CEO, CFO or Governing Council will be able to view all volunteer's details.
+Update- All entities permitted: relevant team manager, human resource, chairman CEO, CFO or Governing Council will be able to edit all volunteer's profiles. 
+|Trigger| an E-mail received to the human resource manager about a new person that want to volunteer|
+|Prerequisite|volunteer filling the joining form|
+|Conditions of Successful Finish|the volunteer profile is created and all relevant entities are updated| 
+|Conditions of Failure Finish|The profile not created|
+|Significant Scenario Success|1. The human resource manager create a new profile.|
+||2. The human resource manager replaced a team to a volunteer.|
+||3. The human resource manager read the volunteer profile.|
 |Extensions (Errors)||
 |Alternative Scenarios||
