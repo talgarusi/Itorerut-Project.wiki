@@ -59,7 +59,7 @@ The software requires a computer and an Internet connection works.
 
 4.2 - Software requirements: 
 
-The software will use the google login service. When the employees will enter their usernames and  password, the data will be sent to the google login service and there will be verified.
+The software will use MEAN stack properties and functionality. 
 
 4.3 - User interface - Prototype: 
 
