@@ -1,6 +1,6 @@
 ###Volunteer Managment Software(VMS) - Software Requirements Specification
   
-##1.Introduction
+##1. Introduction
 1.1 - Goal -
 
  * The product: "VMS" - The product that will organize the volunteer management.
@@ -34,11 +34,11 @@ Security and information availability will be principles in this product
 The rest of this document will discuss the possible using cases that the product might face, the "users stories" that demonstrate them using the system and that way we'll be able to figure future problems and solve them in advance.
 The document also focus on the products requirements.       
 
-##2.Use Cases
+##2. Use Cases
      
  * [_**User Cases**_](https://github.com/talgarusi/Itorerut-Project/wiki/Use-Cases)             
 
-##3.User Stories
+##3. User Stories
 
 
 | US# | Story | Description |
@@ -52,7 +52,7 @@ The document also focus on the products requirements.
 | US7 | VMS Tasks. | The system will be able to create/ read/ update/ delete tasks.<br/>Fields:<br/>1) Project.<br/>2) Details.<br/>3) Due date.<br/>4) Assigning person.<br/>5) Priority.<br/>6) done?<br/><br/>Every volunteer has a task list which includes sub lists, one for each project he participates.<br/>Permissions: Every volunteer has a task list which includes sub lists, one for each project he participates.<br/>Every volunteer is permitted to add/ read/update/create tasks. The volunteer's manager is also permitted to add for his subjects. |
 | US8 | Tasks presentation. | The system will present all task lists belong to a specific volunteer.<br/>The system will also permit team managers to view their team member's task list. |
 
-##4.Environmental requirements
+##4. Environmental requirements
 4.1 - Hardware requirements: 
 
 The software requires a computer and an Internet connection works.
