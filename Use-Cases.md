@@ -31,7 +31,7 @@
 |Extensions (Errors)|None.|
 |Alternative Scenarios|None.|
 
-|Scenario Name| UC2. Volunteer|
+|Scenario Name| UC2. VMS Volunteer |
 |---|---------|
 |Main player|"Human resource manager"|
 |Goal|Create or update volunteer profile and assign him to a specific tea| 
