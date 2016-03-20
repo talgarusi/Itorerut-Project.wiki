@@ -18,19 +18,18 @@
 
 |Scenario Name| UC1. Filling Joining Application Form |
 |---|---------|
-|Main player|Volunteer|
+|Main player|Volunteer.|
 |Goal|Person who wants to join the movement.| 
-|Scope and Level|Volunteer and movement website.|
-|Interested and interests|Volunteer - Want to join the movement , Human resources - Application form is submitted into the human resource data base.|                     
+|Scope and Level|Movement's website, Client.|
+|Interested and interests|Volunteer - Want to join the movement, Human resources - Application form is submitted into the human resource data base.|                     
 |Description|1. The candidate will enter the website and fill up a joining application form on-line. Than he will press send and the application will be submitted into the system.<br/>2. After the application was submitted, the system will send an automatic mail response to the candidate with the movement's details and its coming soon events.<br/>3. The system will send an update e-mail to the candidate letting him know his request is in progress.| 
-|Trigger|The volunteer enter the joining page on movement website |
+|Trigger|The volunteer enter the joining page on movement website.|
 |Prerequisite|The volunteer needs to fill the required fields in the joining form.|
 |Conditions of Successful Finish|The system sends an email response to the candidate.| 
-|Conditions of Failure Finish|The candidate's details will not saved in the system.|
+|Conditions of Failure Finish|The candidate's details will not be saved in the system.|
 |Significant Scenario Success|The joining application form is submitted into the human resource application data base.|
 |Extensions (Errors)|None.|
 |Alternative Scenarios|None.|
-
 
 |Scenario Name| UC2. Organize Shifts Schedule|
 |---|---------|
