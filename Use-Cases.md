@@ -42,8 +42,8 @@
 |Prerequisite|volunteer filling the joining form|
 |Conditions of Successful Finish|the volunteer profile is created and all relevant entities are updated| 
 |Conditions of Failure Finish|The profile not created|
-|Significant Scenario Success|1. The human resource manager create a new profile.
-<br/>2. The human resource manager replaced a team to a volunteer.
-<br/>3. The human resource manager read the volunteer profile.|
+|Significant Scenario Success|1. The human resource manager create a new profile.|
+||2. The human resource manager replaced a team to a volunteer.|
+||3. The human resource manager read the volunteer profile.|
 |Extensions (Errors)||
 |Alternative Scenarios||
