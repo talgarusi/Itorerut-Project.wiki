@@ -63,4 +63,10 @@ The software will use MEAN stack properties and functionality.
 
 4.3 - User interface - Prototype: 
 
-Coming soon !
+Volunteers list:
+
+![](https://github.com/talgarusi/Itorerut-Project/blob/master/prototype-pic1.PNG?raw=true)
+
+Adding new volunteer:
+
+![](https://github.com/talgarusi/Itorerut-Project/blob/master/prototype-pic2.PNG?raw=true)
