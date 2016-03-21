@@ -17,7 +17,7 @@
 
 1.2 - Scope - 
 
-The product is an opportunity to simply the volunteering management process that the team manager does manually most of the time.<br/> The idea is to help him to do it with his own judgment while giving feedback on his decisions. <br/> The system won't make the schedule.
+The product is an opportunity to simply the volunteering management process that the team manager does manually most of the time.<br/> The idea is to help him to do it with his own judgment while giving feedback on his decisions. <br/> The system won't make the manage.
 The product will use MEAN stack properties.  
 Security and information availability will be principles in this product
 
