@@ -48,7 +48,8 @@ d. To limit the product
 (UML diagram)
 </br>
 
-**b. diagram with 3-4 CRC Cards & Class/Object Diagrams**
+**b. sequence "diagram Filling joining app form"**
+![Diagram](http://www.interload.co.il/upload/5567439.jpg)
 </br>
 
 **c. Sequence Diagrams or statechart**
