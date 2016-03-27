@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/talgarusi/Itorerut-Project/master/images/seqDiagramSDS.jpg)
 
-##Submit constrains:
+##Submit Constrains:
 (Assuming the User get-in from the website)
 
 1. "Volunteer" - Optional volunteer that don't have a system profile.</br>
