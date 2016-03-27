@@ -1,47 +1,73 @@
 # SDS
+
+***
+
 </br>
-**## introduction**
+**introduction**
 </br>
-### targets
+
+
+1. targates
+2. capability list
+3. References
+4. Diagrams
+5. Persistence
+6. Non-Functional Requirements
+7. Risk managment</br>
+8. Testing program
+</br>
+***
+### 1. targets
 </br>
 
 (Priorities table with priorities)
 </br>
 
-###capability list
+***
+### 2. capability list
 </br>
 
-###References
+***
+### 3. References
 </br>
 
-
-
-**## Diagrams:**
+***
+### 4. Diagrams:
 </br>
 
-**1. Deployment Diagrams**
+**a. Deployment Diagrams**
 (UML diagram)
 </br>
 
-**2.diagram with 3-4 CRC Cards & Class/Object Diagrams**
+**b. diagram with 3-4 CRC Cards & Class/Object Diagrams**
 </br>
 
-**3.Sequence Diagrams or statechart**
+**c. Sequence Diagrams or statechart**
 </br>
 
-**4.CRC Cards & Class/Object Diagrams**
+**d. (at least 4 diagram)**
 </br>
 
-**## Persistence:**
+***
+### 5. Persistence(storage):
 </br>
 
-**Non-Functional Requirements:**
+***
+### 6. Non-Functional Requirements:
 </br>
 
-**Risk managment:**
+***
+### 7. Risk managment:
 </br>
 
-**Testing program:**
+***
+
+### 8. Testing program:
 </br>
 
+
+***
+***
+(temp text need to delete)
+helpful links text:
 [Exercise Requirements](http://jce-il.github.io/se-class16b/morea/design/experience-project4-sds.html)
