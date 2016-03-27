@@ -1,5 +1,5 @@
 ##Class Diagram (UML):
-![UML](https://github.com/talgarusi/Itorerut-Project/blob/master/images/UMLclassDiagram.jpg?raw=true)
+![UML](https://raw.githubusercontent.com/talgarusi/Itorerut-Project/master/images/UMLclassDiagram2.jpg)
 
 ##Info:
 <Info>
