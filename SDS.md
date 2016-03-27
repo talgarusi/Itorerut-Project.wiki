@@ -16,11 +16,20 @@
 7. Risk managment</br>
 8. Testing program
 </br>
-***
-### 1. targets
-</br>
 
-(Priorities table with priorities)
+***
+
+### 1. targets
+
+</br>
+a. Create a unified map software</br>
+
+b. To create a unified image as much as possible for the staff member</br>
+
+c. Give customers more professional image and high perspective about the product</br>
+
+d. To limit the product
+</br>
 </br>
 
 ***
