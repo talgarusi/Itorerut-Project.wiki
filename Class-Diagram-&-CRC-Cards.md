@@ -6,3 +6,4 @@
 
 ##CRC Cards:
 <Cards>
+![CRC-Cards](https://raw.githubusercontent.com/talgarusi/Itorerut-Project/master/images/CRC-cards.jpg)
