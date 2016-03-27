@@ -1,5 +1,4 @@
 ![](https://raw.githubusercontent.com/talgarusi/Itorerut-Project/master/images/seqDiagramSDS.jpg)
-
 ##Submit Constrains:
 (Assuming the User get-in from the website)
 
