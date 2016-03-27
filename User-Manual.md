@@ -4,19 +4,20 @@
 
 * 
 
-*
+* 
+ 
 
 ###How to use as a Human resource
 
-*
+* 
 
-*
+* 
 
 ###How to use as a Team manager
 
-*
+* 
 
-*
+* 
 
 
 ##BUGS Report
