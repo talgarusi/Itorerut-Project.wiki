@@ -8,7 +8,7 @@
   * [Iteration 1 - MVP](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-1---MVP)
   * [Iteration 2 - Events Feature](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-2---Events-Feature)
   * [Iteration 3 - Tasks Feature](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-3---Tasks-Feature)
-  * [Iteration 4 - Checking](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-3---Checking)
+  * [Iteration 4 - Checking](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-4---Checking)
 * Manuals
   * [User Manual](https://github.com/talgarusi/Itorerut-Project/wiki/User-Manual)
 * [Team](https://github.com/talgarusi/Itorerut-Project/wiki/Team)
