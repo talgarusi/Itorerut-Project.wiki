@@ -2,9 +2,9 @@
 
 |Goal|Details|
 |----|---------|
-|||
-|||
-|||
+|Filling Joining Application Form|[View issue](https://github.com/talgarusi/Itorerut-Project/issues/5)|
+|VMS Volunteer|[View issue](https://github.com/talgarusi/Itorerut-Project/issues/6)|
+|Alert Team Leaders to Update Volunteers details.|[View issue](https://github.com/talgarusi/Itorerut-Project/issues/7)|
 
 ##Team members for this iteration:
 
