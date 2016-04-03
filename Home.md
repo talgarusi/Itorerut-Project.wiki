@@ -31,4 +31,6 @@ Please visit our wiki for further project info:
 
 ### [Inception](https://github.com/talgarusi/Itorerut-Project/wiki/Project-Inception-Planning-Page)
 
-### [User Manual](https://github.com/talgarusi/Itorerut-Project/wiki/User-Manual) (empty)
+### [Huboard](https://huboard.com/talgarusi/Itorerut-Project/)
+
+### [User Manual](https://github.com/talgarusi/Itorerut-Project/wiki/User-Manual)
