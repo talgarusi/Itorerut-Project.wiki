@@ -25,12 +25,14 @@ Please visit our wiki for further project info:
 ### [Idea document](docs/idea.pdf) 
 ### [Idea Presentation](https://drive.google.com/file/d/0B86tGEa84ZqzN0VZemVfYkxsaTJTTnkwVjhpX0xEcUlrTWFZ/view)
 
+### [Inception](https://github.com/talgarusi/Itorerut-Project/wiki/Project-Inception-Planning-Page)
+
 ### [SRS - Software Requirements Specification](https://github.com/talgarusi/Itorerut-Project/wiki/SRS)
 
 ### [SDS - Software Design Specification](https://github.com/talgarusi/Itorerut-Project/wiki/SDS) 
 
-### [Inception](https://github.com/talgarusi/Itorerut-Project/wiki/Project-Inception-Planning-Page)
-
 ### [Huboard](https://huboard.com/talgarusi/Itorerut-Project/)
+
+### [Iteration 0 - ZFR](https://github.com/talgarusi/Itorerut-Project/wiki/iteration-0---ZFR) 
 
 ### [User Manual](https://github.com/talgarusi/Itorerut-Project/wiki/User-Manual)
