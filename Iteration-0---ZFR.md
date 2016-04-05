@@ -24,3 +24,5 @@ ZFR focus on organize the management and infrastructure aspects without product 
 
 ## Next Iteration 
 * [Iteration 1 MVP](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-1---MVP)
+### Design next step:
+because it is the first time we need to plan the next iteration and this iteration is the MVP so we want to give the planing part more time and to do it right
