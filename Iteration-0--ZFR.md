@@ -3,9 +3,7 @@ This document defines the manner required for further development project.
 <br>
 ZFR focus on organize the management and infrastructure aspects without product supply.
 
-## Product Backlog
-
-* [Product Backlog](https://github.com/talgarusi/Itorerut-Project/issues)
+## [Product Backlog](https://github.com/talgarusi/Itorerut-Project/issues)
 
 ## Version Control 
 * [Source Code](https://github.com/talgarusi/Itorerut-Project)
