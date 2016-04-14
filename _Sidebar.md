@@ -4,7 +4,7 @@
   * [SRS](https://github.com/talgarusi/Itorerut-Project/wiki/SRS)
   * [SDS](https://github.com/talgarusi/Itorerut-Project/wiki/SDS)
 * Iterations
-  * [Iteration 0 - ZFR](https://github.com/talgarusi/Itorerut-Project/wiki/iteration-0---ZFR)
+  * [Iteration 0 - ZFR](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-0--ZFR)
   * [Iteration 1 - MVP](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-1---MVP)
   * [Iteration 2 - Events Feature](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-2---Events-Feature)
   * [Iteration 3 - Tasks Feature](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-3---Tasks-Feature)
