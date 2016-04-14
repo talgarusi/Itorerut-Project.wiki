@@ -18,7 +18,7 @@ ZFR focus on organize the management and infrastructure aspects without product 
 ## Prototype
 
 * [Web - Current Prototype Version](http://wake.ofirnagadi.com)
-* [App - Current Prototype Version](http://final-project-jce.azurewebsites.net/)
+* [App - Current Prototype Version](http://vms-project1.azurewebsites.net/)
 
 ## Next Iteration 
 * [Iteration 1 MVP](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-1---MVP) </br>
