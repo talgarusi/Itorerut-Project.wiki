@@ -27,7 +27,7 @@
                - Enable the option to the add\remove\edit members.
 
 
-####Implementation Step:
+###Implementation Step:
 | #        |           Title                       | Estimate Time (hours)|
 |----------|---------------------------------------|------------------|
 |    1     |Create new WP website|50| 
@@ -36,6 +36,21 @@
 |    4     |add the option to add\remove\edit members to the DB|9| 
 
 ###Iteration Result:
+
+####Members table
+![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%201%20images/pic1.png?raw=true)
+
+####Add new members 
+![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%201%20images/pic2.png?raw=true)
+
+####Edit\delete members 
+![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%201%20images/pic3.png?raw=true)
+
+####Joining form
+![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%201%20images/pic4.png?raw=true)
+
+####[The WP website](http://wake.ofirnagadi.com/)
+![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%201%20images/pic5.png?raw=true)
 
 ##Task status:
 
