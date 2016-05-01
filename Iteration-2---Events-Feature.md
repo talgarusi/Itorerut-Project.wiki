@@ -70,20 +70,6 @@ Total : 44 points.
 
 ###[Link to deployment](http://vms-project1.azurewebsites.net/)
 
-####Members table
-![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%201%20images/pic1.png?raw=true)
-
-####Add new members 
-![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%201%20images/pic2.png?raw=true)
-
-####Edit\delete members 
-![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%201%20images/pic3.png?raw=true)
-
-####Joining form
-![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%201%20images/pic4.png?raw=true)
-
-####[The WP website](http://wake.ofirnagadi.com/)
-![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%201%20images/pic5.png?raw=true)
 
 ##Task status:
 
@@ -94,31 +80,12 @@ Total : 44 points.
 ##Accomplished points:
 Points rates are between 1-10
 
-VMS web application :
-- Deploy web application at AZURE - 1 point.44 - **DONE**
-- Create the server side with Nodejs and express - 4 points. - **DONE**
-- Create route between pages - 5 point. - **DONE**
-- Build the main members page - 4 point. - **DONE**
-- Add\Delete\Edit members functionality to the members page - 7 points. - **DONE**
-- Create the DB side with MongoDB - 8 points. - **NOT DONE data on localstorage for this iteration** 
-
-Itorerut WP site:
-- Select Design to the website (we all agree on parallax scrolling) - 2 points. - **DONE**
-- Build the structure of the WP site - 5 points. - **DONE**
-- Create the joining form on the website - 3 points. - **DONE**
-- Start to insert date according to customer request - 5 points. - **DONE**
-
-Total: 36 points.
 
 ##Team Meetings
 Start-Iteration Meeting
 
 ##Client feedback:
-1. Add the option for filter the table.
-2. the colors of the WP website.
-3. was very excited from the result.
+
 
 ##Iteration Conclusion
-- The MVP of our application done with success.
-- All the planned features were accomplished except the MongoDB integretion.
-- In the next iterations we will stay around the 25-30 points - its more reliable and efficient. 
+ 
