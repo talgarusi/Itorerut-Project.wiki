@@ -61,6 +61,12 @@ Total : 27 points.
 
 [Missions tracking on huboard](https://huboard.com/talgarusi/Itorerut-Project/)
 
+##Before Iteration:
+![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%201%20images/huboard.png?raw=true)
+
+##After Iteration:
+
+
 ##Accomplished points:
 
 ##Team Meetings
