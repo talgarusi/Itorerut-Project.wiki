@@ -112,6 +112,14 @@ Total: 36 points.
 
 ##Team Meetings
 Start-Iteration Meeting
+- Planned points for this iteration.
+- Split tasks between team members.
+- Build the wiki iteration structure.
+
+End-Iteration Meeting
+- View iteration result.
+- Testing the iteration result and open issues on bugs.
+- Re-write the iteration result wiki
 
 ##Client feedback:
 1. Add the option for filter the table.
