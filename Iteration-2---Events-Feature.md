@@ -27,7 +27,7 @@ Itorerut WP site:
 Total : 44 points.
 
 ##Team members for this iteration:
-1.Ofir Nagadi:
+1.Tal Garusi:
                
                - Select Design to the website
 
@@ -37,7 +37,7 @@ Total : 44 points.
 
                - Start to insert date according to customer request
 
-2.Shon Otmazgin:
+2.Moshe nagdai:
                
                - Deploy web application at AZURE
 
@@ -55,16 +55,16 @@ Total : 44 points.
 ###Implementation Step:
 | #        |           Title                       | Estimate Time (hours)|
 |----------|---------------------------------------|------------------|
-|    1     |select WP design|3| 
-|    2     |build the WP structure|45|
-|    3     |Create the joining form|5| 
-|    4     |adding data to the website|45| 
-|    5     |deploy a web application at AZURE|1| 
-|    6     |create the server side|10|
-|    7     |Create routes between pages|6| 
-|    8     |Build the main members page|9| 
-|    9     |Add\Delete\Edit members functionality to the members page|9| 
-|    10    |Create the DB side with MongoDB|10| 
+|    1     |    | | 
+|    2     | | |
+|    3     | | | 
+|    4     | | | 
+|    5     | | | 
+|    6     | | |
+|    7     | | | 
+|    8     | | | 
+|    9     | | | 
+|    10    | | | 
 
 ##Iteration Result:
 
