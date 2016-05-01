@@ -7,6 +7,25 @@
 |Create members page|Creating members page which display all the movement members in one table|
 |Add\Remove\Edit volunteer|We will implement removing and adding an employee from the DataStore|
 
+##Planned points:
+Points rates are between 1-10
+
+VMS web application :
+- Deploy web application at AZURE - 1 point.44
+- Create the server side with Nodejs and express - 4 points.
+- Create route between pages - 5 point.
+- Build the main members page - 4 point.
+- Add\Delete\Edit members functionality to the members page - 7 points.
+- Create the DB side with MongoDB - 8 points.
+
+Itorerut WP site:
+- Select Design to the website (we all agree on parallax scrolling) - 2 points.
+- Build the structure of the WP site - 5 points.
+- Create the joining form on the website - 3 points.
+- Start to insert date according to customer request - 5 points.
+
+Total : 44 points.
+
 ##Team members for this iteration:
 1.Ofir Nagadi:
                
@@ -35,7 +54,9 @@
 |    3     |Create the members page|8| 
 |    4     |add the option to add\remove\edit members to the DB|9| 
 
-###Iteration Result:
+##Iteration Result:
+
+###[Link to deployment](http://vms-project1.azurewebsites.net/)
 
 ####Members table
 ![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%201%20images/pic1.png?raw=true)
@@ -57,6 +78,25 @@
 [Task Table](https://github.com/talgarusi/Itorerut-Project/milestones/iteration%201%20-%20MVP)
 
 [Missions tracking on huboard](https://huboard.com/talgarusi/Itorerut-Project/)
+
+##Accomplished points:
+Points rates are between 1-10
+
+VMS web application :
+- Deploy web application at AZURE - 1 point.44 - **DONE**
+- Create the server side with Nodejs and express - 4 points. - **DONE**
+- Create route between pages - 5 point. - **DONE**
+- Build the main members page - 4 point. - **DONE**
+- Add\Delete\Edit members functionality to the members page - 7 points. - **DONE**
+- Create the DB side with MongoDB - 8 points. - **NOT DONE data on localstorage for this iteration** 
+
+Itorerut WP site:
+- Select Design to the website (we all agree on parallax scrolling) - 2 points. - **DONE**
+- Build the structure of the WP site - 5 points. - **DONE**
+- Create the joining form on the website - 3 points. - **DONE**
+- Start to insert date according to customer request - 5 points. - **DONE**
+
+Total: 36 points.
 
 ##Client feedback:
 1. Add the option for filter the table.
