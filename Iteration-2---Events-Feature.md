@@ -2,7 +2,7 @@
 
 |Goal|Details|
 |----|---------|
-|New WP website|In order to make "itorerut" movement for accessible and friendly we will deploy new one page design website which will be optimize for mobile devices.|
+|create a calendar template|to .|
 |Filling Joining Application Form on the movement website|In order to join "itorerut" movement one needs to fill an online form which is found on the movement's website. This form is sent automatically to human resource management to be handled.|
 |Create members page in the web application|Creating members page which display all the movement members in one table|
 |Add\Remove\Edit members|We will implement removing and adding an member(volunteer) from the Data base|
