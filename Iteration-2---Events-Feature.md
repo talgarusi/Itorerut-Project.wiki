@@ -2,9 +2,9 @@
 
 |Goal|Details|
 |----|---------|
-|create a calendar template|to .|
-|Filling Joining Application Form on the movement website|In order to join "itorerut" movement one needs to fill an online form which is found on the movement's website. This form is sent automatically to human resource management to be handled.|
-|Create members page in the web application|Creating members page which display all the movement members in one table|
+|create a calendar template|to create a pattern for the calendar that could contain all the necessary function according to the client request.|
+|event app |In order to make the calendar effective we need to create app event that will work on the movement calendar in a full synchronization and would be easy to operate.|
+||Creating members page which display all the movement members in one table|
 |Add\Remove\Edit members|We will implement removing and adding an member(volunteer) from the Data base|
 
 ##Planned points:
