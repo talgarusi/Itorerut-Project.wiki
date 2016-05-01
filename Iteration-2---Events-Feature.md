@@ -2,90 +2,70 @@
 
 |Goal|Details|
 |----|---------|
-|create a calendar template|to create a pattern for the calendar that could contain all the necessary function according to the client request.|
-|event app |In order to make the calendar effective we need to create app event that will work on the movement calendar in a full synchronization and would be easy to operate.|
-||Creating members page which display all the movement members in one table|
-|Add\Remove\Edit members|We will implement removing and adding an member(volunteer) from the Data base|
+|create a calendar template|to create a pattern for the calendar that could contain all the necessary function according to the client request. [view user story](https://github.com/talgarusi/Itorerut-Project/issues/10)|
+|event feature |In order to make the calendar effective we need to create event feature that will work on the movement calendar in a full synchronization and would be easy to operate. [view user story](https://github.com/talgarusi/Itorerut-Project/issues/10)|
+
 
 ##Planned points:
 Points rates are between 1-10
 
-VMS web application :
-- Deploy web application at AZURE - 1 point.44
-- Create the server side with Nodejs and express - 4 points.
-- Create routes between pages - 5 point.
-- Build the main members page - 4 point.
-- Add\Delete\Edit members functionality to the members page - 7 points.
-- Create the DB side with MongoDB - 8 points.
+- Select a calendar design - 2 points.
+- Build the main calendar page - 4 point.
+- Build an event pop-up window for the calendar - 6 points.
+- integrate the events with the calendar - 6 points.
+- integrate the calendar and the events with our main application - 4 points.
+- integrate the calendar with DB - (currently localstorage) - 5 points.
 
-Itorerut WP site:
-- Select Design to the website (we all agree on parallax scrolling) - 2 points.
-- Build the structure of the WP site - 5 points.
-- Create the joining form on the website - 3 points.
-- Start to insert date according to customer request - 5 points.
-
-Total : 44 points.
+Total : 27 points.
 
 ##Team members for this iteration:
 1.Tal Garusi:
                
-               - Select Design to the website
+               - Select a calendar design 
 
-               - Build the structure of the WP site
+               - Build the main calendar page 
 
-               - Create the joining form on the website
+               - integrate the calendar and the events with our main application 
 
-               - Start to insert date according to customer request
+               - integrate the calendar with DB - (currently localstorage)
 
 2.Moshe nagdai:
+
+               - Select a calendar design 
+
+               - Build an event pop-up window for the calendar 
+
+               - integrate the events with the calendar 
+
+               - integrate the calendar with DB - (currently localstorage)
                
-               - Deploy web application at AZURE
-
-               - Create the server side with Nodejs and express
-
-               - Create routes between pages
-
-               - Build the main members page 
-
-               - Add\Delete\Edit members functionality to the members page
-
-               - Create the DB side with MongoDB
 
 
 ###Implementation Step:
 | #        |           Title                       | Estimate Time (hours)|
 |----------|---------------------------------------|------------------|
-|    1     |    | | 
-|    2     | | |
-|    3     | | | 
-|    4     | | | 
-|    5     | | | 
-|    6     | | |
-|    7     | | | 
-|    8     | | | 
-|    9     | | | 
-|    10    | | | 
+|    1     |Select a calendar design |3| 
+|    2     |Build the main calendar page | 11|
+|    3     |Build an event pop-up window for the calendar |9 | 
+|    4     |integrate the events with the calendar  |16 | 
+|    5     |integrate the calendar and the events with our main application |5| 
+|    6     |integrate the calendar with DB - (currently localstorage) |6|
 
 ##Iteration Result:
 
 ###[Link to deployment](http://vms-project1.azurewebsites.net/)
 
-
 ##Task status:
 
-[Task Table](https://github.com/talgarusi/Itorerut-Project/milestones/iteration%201%20-%20MVP)
+[Task Table](https://github.com/talgarusi/Itorerut-Project/milestones/iteration%202%20-%20Events%20feature)
 
 [Missions tracking on huboard](https://huboard.com/talgarusi/Itorerut-Project/)
 
 ##Accomplished points:
-Points rates are between 1-10
-
 
 ##Team Meetings
-Start-Iteration Meeting
 
 ##Client feedback:
-
 
 ##Iteration Conclusion
  
