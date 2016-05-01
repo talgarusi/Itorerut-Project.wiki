@@ -91,6 +91,8 @@ Total : 44 points.
 
 [Missions tracking on huboard](https://huboard.com/talgarusi/Itorerut-Project/)
 
+![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%201%20images/huboard.png?raw=true)
+
 ##Accomplished points:
 Points rates are between 1-10
 
