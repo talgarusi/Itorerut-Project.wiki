@@ -112,6 +112,21 @@ Itorerut WP site:
 
 Total: 36 points.
 
+##Testing
+- Deploy web application at AZURE - **verified with AZURE interface**
+- Create the server side with Nodejs and express - **checking all node modules installed (npm)**
+- Create route between pages -  
+**verified routes of the server on 
+localhost:3000, localhost:3000\todos, localhost:3000\contacts, localhost:3000\contact\:id 
+also same tests on AZURE***
+- Build the main members page - **verified see [table](http://vms-project1.azurewebsites.net/contacts)**
+- Add\Delete\Edit members functionality to the members page - **functionality verified, Add\Delete\Edit members tested and was verified on localhost chace for now**
+
+- Build the structure of the WP site - **verified with client**
+- Create the joining form on the website - 
+**few test forms were filled and all details were received in the email hr@in-jerusalem.org**
+- Start to insert date according to customer request - **data inserted**
+
 ##Team Meetings
 Start-Iteration Meeting
 - Planned points for this iteration.
