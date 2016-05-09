@@ -144,8 +144,8 @@ End-Iteration Meeting
 3. was very excited from the result.
 
 ##Code reviews
--Commit: [added iteration 1 images](https://github.com/talgarusi/Itorerut-Project/commit/1223b47a06204d49dfa725e8bbfd1ac058566561#commitcomment-17396805)
--
+- Commit: [added iteration 1 images](https://github.com/talgarusi/Itorerut-Project/commit/1223b47a06204d49dfa725e8bbfd1ac058566561#commitcomment-17396805)
+
 
 ##Iteration Conclusion
 - The MVP of our application done with success.
