@@ -45,7 +45,7 @@ Total : 24 points.
 ####Joining form
 ![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%201%20images/pic4.png?raw=true)
 
-####[The donation area](http://wake.ofirnagadi.com/)
+####The donation area
 ![](https://raw.githubusercontent.com/talgarusi/Itorerut-Project/master/images/Iteretion%201%20images/pic6.png)
 
 ####[The WP website](http://wake.ofirnagadi.com/)
