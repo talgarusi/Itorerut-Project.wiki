@@ -9,7 +9,7 @@
   * [Iteration 2 - Events Feature](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-2---Events-Feature)
   * [Iteration 3 - Tasks Feature](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-3---Tasks-Feature)
   * [Iteration 4 - Checking](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-4---Checking)
-  * [Iteration S - Web devlop](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-4---Checking)
+  * [Iteration S - Web devlop](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-S)
 
 * Manuals
   * [User Manual](https://github.com/talgarusi/Itorerut-Project/wiki/User-Manual)
