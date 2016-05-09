@@ -143,6 +143,10 @@ End-Iteration Meeting
 2. the colors of the WP website.
 3. was very excited from the result.
 
+##Code reviews
+-Commit: [added iteration 1 images](https://github.com/talgarusi/Itorerut-Project/commit/1223b47a06204d49dfa725e8bbfd1ac058566561#commitcomment-17396805)
+-
+
 ##Iteration Conclusion
 - The MVP of our application done with success.
 - All the planned features were accomplished except the MongoDB integretion.
