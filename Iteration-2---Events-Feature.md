@@ -89,6 +89,18 @@ Total : 27 points.
 
 ##Team Meetings
 
+##Team Meetings
+Start-Iteration Meeting
+- Planned points for this iteration.
+- Split tasks between team members(tal&moshe).
+- Build the wiki iteration structure.
+
+End-Iteration Meeting
+- View iteration result.
+- Testing the iteration result and open issues on bugs.
+- fixed the bugs that we found.
+- Re-write the iteration result wiki.
+
 ##Client feedback:
 
 ##Iteration Conclusion
