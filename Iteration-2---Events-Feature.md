@@ -109,7 +109,7 @@ End-Iteration Meeting
 - Re-write the iteration result wiki.
 
 ##Client feedback:
-not done yet. 
+for the moment we still dont have a Client feedback. 
 
 ##Iteration Conclusion
 
