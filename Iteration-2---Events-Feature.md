@@ -55,9 +55,21 @@ Total : 27 points.
 
 ###[Link to deployment](http://vms-project1.azurewebsites.net/)
 
-##calendar template ![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%202%20images/calendar.png?raw=true)
+####Select a calendar design and build the main calendar page
+![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%202%20images/calendar-small.png)
+![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%202%20images/calendar.png)
 
-##add event to calendar platform  ![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%202%20images/calendar-event-popup.png?raw=true)
+####Build an event pop-up window for the calendar
+![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%202%20images/calendar-event-popup.png)
+
+
+####integrate the events with the calendar
+![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%202%20images/calendarEvent.png)
+
+
+##calendar template ![](https://i.imgsafe.org/a505f53.png)
+
+##add event to calendar platform  ![](https://i.imgsafe.org/8265868.png)
 
 ##Task status:
 
@@ -69,6 +81,8 @@ Total : 27 points.
 ![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%201%20images/huboard.png?raw=true)
 
 ##After Iteration:
+
+
 
 
 ##Accomplished points:
