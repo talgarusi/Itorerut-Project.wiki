@@ -55,7 +55,7 @@ Total : 27 points.
 
 ###[Link to deployment](http://vms-project1.azurewebsites.net/)
 
-##calendar template ![](https://i.imgsafe.org/a505f53.png)
+##calendar template ![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%202%20images/calendar.png?raw=true)
 
 ##add event to calendar platform  ![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%202%20images/calendar-event-popup.png?raw=true)
 
