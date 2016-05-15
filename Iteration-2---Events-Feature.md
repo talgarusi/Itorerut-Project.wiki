@@ -88,8 +88,6 @@ Total : 27 points.
 ##Accomplished points:
 
 ##Team Meetings
-
-##Team Meetings
 Start-Iteration Meeting
 - Planned points for this iteration.
 - Split tasks between team members(tal&moshe).
