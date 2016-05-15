@@ -109,6 +109,11 @@ End-Iteration Meeting
 - Re-write the iteration result wiki.
 
 ##Client feedback:
+not done yet. 
 
 ##Iteration Conclusion
+
+- the calendar app is done with grate success.
+- the planing of the iteration was quite good and was implement well.
+- the point planing for this iteration was accurate.  
  
