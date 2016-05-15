@@ -86,6 +86,15 @@ Total : 27 points.
 
 
 ##Accomplished points:
+Points rates are between 1-10
+
+VMS web application :
+- Select a calendar design - 2 points.- **DONE**
+- Build the main calendar page - 4 point.- **DONE**
+- Build an event pop-up window for the calendar - 6 points.- **DONE**
+- integrate the events with the calendar - 6 points.- **DONE**
+- integrate the calendar and the events with our main application - 4 points. **DONE**
+- integrate the calendar with DB - (currently localstorage) - 5 points. **not DONE** 
 
 ##Team Meetings
 Start-Iteration Meeting
