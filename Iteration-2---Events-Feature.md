@@ -57,7 +57,7 @@ Total : 27 points.
 
 ##calendar template ![](https://i.imgsafe.org/a505f53.png)
 
-##add event to calendar platform  ![](https://i.imgsafe.org/8265868.png)
+##add event to calendar platform  ![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%202%20images/calendar-event-popup.png?raw=true)
 
 ##Task status:
 
