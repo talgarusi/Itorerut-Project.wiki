@@ -66,6 +66,12 @@ Total : 27 points.
 ####integrate the events with the calendar
 ![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%202%20images/calendarEvent.png)
 
+####integrate the calendar with the DB
+![](https://raw.githubusercontent.com/talgarusi/Itorerut-Project/master/images/Iteretion%202%20images/validitonSave.png)
+![](https://raw.githubusercontent.com/talgarusi/Itorerut-Project/master/images/Iteretion%202%20images/DBsaved.png)
+####event inputs validation
+![Invalid because the dates (the button is disabled)](https://raw.githubusercontent.com/talgarusi/Itorerut-Project/master/images/Iteretion%202%20images/validiton.png) 
+![Valid](https://raw.githubusercontent.com/talgarusi/Itorerut-Project/master/images/Iteretion%202%20images/validitonSave.png)
 
 ##calendar template ![](https://i.imgsafe.org/a505f53.png)
 
