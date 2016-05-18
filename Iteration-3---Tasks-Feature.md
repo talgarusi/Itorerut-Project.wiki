@@ -103,6 +103,12 @@ Total accomplished points : 31/31
 - [Review 3](https://github.com/talgarusi/Itorerut-Project/issues/27)
 - [Review 4](https://github.com/talgarusi/Itorerut-Project/issues/19)
 
+##Testing:
+
+- Add\Remove\Edit functionality for the lists - functionality was test by 6 different peoples throw web applicatio [fixed bug 1](https://github.com/talgarusi/Itorerut-Project/issues/23).
+- Add\Remove\Edit functionality for tasks(sub-lists) - functionality was test by 6 different peoples throw web application [fixed bug 1](https://github.com/talgarusi/Itorerut-Project/issues/15), [fixed bug 2](https://github.com/talgarusi/Itorerut-Project/issues/16)
+- integrate the ToDo with DB - verify "list" collection were added with expected documents in mLAB.
+- integrate the members(MVP) with DB - verify "contacts" collection were added with expected documents in mLAB.
 
 ##Client feedback:
 - All the lists need to be share with all the movment members.
