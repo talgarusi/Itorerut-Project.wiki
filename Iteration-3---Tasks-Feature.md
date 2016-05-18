@@ -2,80 +2,114 @@
 
 |Goal|Details|
 |----|---------|
-|create a calendar template|to create a pattern for the calendar that could contain all the necessary function according to the client request. [view user story](https://github.com/talgarusi/Itorerut-Project/issues/10)|
-|event feature |In order to make the calendar effective we need to create event feature that will work on the movement calendar in a full synchronization and would be easy to operate. [view user story](https://github.com/talgarusi/Itorerut-Project/issues/10)|
-
+|VMS Tasks|Every volunteer has a task list which includes sub lists ToDO list. [view user story](https://github.com/talgarusi/Itorerut-Project/issues/11)|
+|Tasks presentation|The system will present all task lists belong to a specific volunteer. [view user story](https://github.com/talgarusi/Itorerut-Project/issues/12)|
+|DB integration|In this iteration we are start to save our data in a global DB using mLab. [see issue](https://github.com/talgarusi/Itorerut-Project/issues/24)|
 
 ##Planned points:
 Points rates are between 1-10
 
-- Select a calendar design - 2 points.
-- Build the main calendar page - 4 point.
-- Build an event pop-up window for the calendar - 6 points.
-- integrate the events with the calendar - 6 points.
-- integrate the calendar and the events with our main application - 4 points.
-- integrate the calendar with DB - (currently localstorage) - 5 points.
+- Select a Todo design page(sidebar and content) - 2 points.
+- Build the main Todo page with sidebar for all the lists - 5 point.
+- Add\Remove\Edit functionality for the lists - 7 points.
+- For each list add Add\Remove\Edit functionality for tasks(sub-lists) - 7 points.
+- integrate the ToDo with DB - 5 points.
+- integrate the members(MVP) with DB - 5 points.
 
-Total : 27 points.
+Total : 31 points.
 
 ##Team members for this iteration:
-1.Tal Garusi:
+1.Shon Otmazgin:
                
-               - Select a calendar design 
+               - Select a Todo design page
 
-               - Build the main calendar page 
+               - Build the main Todo page with sidebar for the lists 
 
-               - integrate the calendar and the events with our main application 
+               - Add\Remove\Edit functionality for the lists 
 
-               - integrate the calendar with DB - (currently localstorage)
-
-2.Moshe nagdai:
-
-               - Select a calendar design 
-
-               - Build an event pop-up window for the calendar 
-
-               - integrate the events with the calendar 
-
-               - integrate the calendar with DB - (currently localstorage)
+               - For each list add Add\Remove\Edit functionality for tasks(sub-lists)
                
-
+               - integrate the ToDo with DB
+               
+               - integrate the members(MVP) with DB
 
 ###Implementation Step:
 | #        |           Title                       | Estimate Time (hours)|
 |----------|---------------------------------------|------------------|
-|    1     |Select a calendar design |3| 
-|    2     |Build the main calendar page | 11|
-|    3     |Build an event pop-up window for the calendar |9 | 
-|    4     |integrate the events with the calendar  |16 | 
-|    5     |integrate the calendar and the events with our main application |5| 
-|    6     |integrate the calendar with DB - (currently localstorage) |6|
+|    1     |Select a Todo design page |3| 
+|    2     |Build the main Todo page with sidebar for the lists  | 15|
+|    3     |Add\Remove\Edit functionality for the lists |5 | 
+|    4     |For each list add Add\Remove\Edit functionality for tasks(sub-lists)  |10 | 
+|    5     |integrate the ToDo with DB |6| 
+|    6     |integrate the members(MVP) with DB |6|
 
 ##Iteration Result:
 
 ###[Link to deployment](http://vms-project1.azurewebsites.net/)
 
-##calendar template ![](https://i.imgsafe.org/a505f53.png)
+###ToDo list page
+![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%203%20images/todosnapshot.PNG?raw=true)
 
-##add event to calendar platform  ![](https://i.imgsafe.org/8265868.png)
+###Adding new list
+![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%203%20images/createListSnapshot.PNG?raw=true)
 
 ##Task status:
 
-[Task Table](https://github.com/talgarusi/Itorerut-Project/milestones/iteration%202%20-%20Events%20feature)
+[Task Table](https://github.com/talgarusi/Itorerut-Project/milestones/iteration%203%20-%20Tasks%20feature)
 
 [Missions tracking on huboard](https://huboard.com/talgarusi/Itorerut-Project/)
 
 ##Before Iteration:
-![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%201%20images/huboard.png?raw=true)
+![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%202%20images/Huboard.png?raw=true)
 
 ##After Iteration:
+![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%203%20images/huboard.PNG?raw=true)
 
 
 ##Accomplished points:
 
+- Select a Todo design page(sidebar and content) - 2 points. **DONE**
+- Build the main Todo page with sidebar for all the lists - 5 point. **DONE**
+- Add\Remove\Edit functionality for the lists - 7 points. **DONE**
+- For each list add Add\Remove\Edit functionality for tasks(sub-lists) - 7 points. **DONE**
+- integrate the ToDo with DB - 5 points. **DONE**
+- integrate the members(MVP) with DB - 5 points. **DONE**
+
+Total accomplished points : 31/31 
+
 ##Team Meetings
 
+###Start-Iteration Meeting
+
+- Planned points for this iteration.
+- Build the wiki iteration structure.
+- Meeting was short, all the work are well-Known to the team.
+
+###End-Iteration Meeting
+
+- View iteration result.
+- Testing the iteration result and open issues on bugs.
+- Re-write the iteration result wiki.
+
+**Note**: during the iteration result briefing with the team, some user experience suggestion were test:
+
+- [Adding new task with enter](https://github.com/talgarusi/Itorerut-Project/issues/17)
+- [Choose the name of a new list](https://github.com/talgarusi/Itorerut-Project/issues/18)
+- [Ask before deleting list](https://github.com/talgarusi/Itorerut-Project/issues/19)
+
+##Team Review:
+- [Review 1](https://github.com/talgarusi/Itorerut-Project/issues/17)
+- [Review 2](https://github.com/talgarusi/Itorerut-Project/issues/23)
+- [Review 3](https://github.com/talgarusi/Itorerut-Project/issues/27)
+- [Review 4](https://github.com/talgarusi/Itorerut-Project/issues/19)
+
+
 ##Client feedback:
+- All the lists need to be share with all the movment members.
+- Positive reactions when using the feature.
 
 ##Iteration Conclusion
+- The tasks feature of our application done with success.
+- All the planned points were accomplished.
+- Team meeting are good for testing and user experience.
  
