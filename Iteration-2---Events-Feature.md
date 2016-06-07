@@ -102,6 +102,13 @@ VMS web application :
 - integrate the calendar and the events with our main application - 4 points. **DONE**
 - integrate the calendar with DB - (currently localstorage) - 5 points. **not DONE** 
 
+##Team Review:
+- [Review 1](https://github.com/talgarusi/Itorerut-Project/issues/26)
+- [Review 2](https://github.com/talgarusi/Itorerut-Project/issues/30)
+- [Review 3](https://github.com/talgarusi/Itorerut-Project/issues/9)
+- [Review 4](https://github.com/talgarusi/Itorerut-Project/issues/8)
+
+
 ##Team Meetings
 Start-Iteration Meeting
 - Planned points for this iteration.
