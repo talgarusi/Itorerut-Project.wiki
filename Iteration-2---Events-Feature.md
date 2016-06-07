@@ -131,7 +131,10 @@ End-Iteration Meeting
 - integrate the members(MVP) with DB - verify "contacts" collection were added with expected documents in mLAB.
 
 ##Client feedback:
-for the moment we still dont have a Client feedback. 
+1. Add a option to attach 2 events.
+2. to change the background and colors of the calendar .
+3. was very excited from the result.
+
 
 ##Iteration Conclusion
 
