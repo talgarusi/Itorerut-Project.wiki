@@ -115,11 +115,20 @@ Start-Iteration Meeting
 - Split tasks between team members(tal&moshe).
 - Build the wiki iteration structure.
 
+
+
 End-Iteration Meeting
 - View iteration result.
 - Testing the iteration result and open issues on bugs.
 - fixed the bugs that we found.
 - Re-write the iteration result wiki.
+
+##Testing:
+
+- next\prev\Edit buttons disappear in some cases  [fixed bug 1](https://github.com/talgarusi/Itorerut-Project/issues/47).
+- problem with the DB and the server
+ [fixed bug 1](https://github.com/talgarusi/Itorerut-Project/issues/33).
+- integrate the members(MVP) with DB - verify "contacts" collection were added with expected documents in mLAB.
 
 ##Client feedback:
 for the moment we still dont have a Client feedback. 
