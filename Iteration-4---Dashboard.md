@@ -11,14 +11,14 @@
 ##Planned points:
 Points rates are between 1-10
 
-- Select a Todo design page(sidebar and content) - 2 points.
-- Build the main Todo page with sidebar for all the lists - 5 point.
-- Add\Remove\Edit functionality for the lists - 7 points.
-- For each list add Add\Remove\Edit functionality for tasks(sub-lists) - 7 points.
-- integrate the ToDo with DB - 5 points.
-- integrate the members(MVP) with DB - 5 points.
+- Select the design for the dashboard page(what sections we choose to put) - 4 points.
+- Build the page sections - mostly css and html - 3 point.
+- Add the 3 boxes area including reciving data from the DB. - 5 points.
+- Add (about 5) main undone tasks from the todo list, and create functionality to calculate for the progeress bar. - 7 points.
+- Create graphic area to show how many completed and uncompleted tasks in the to do list.  - 5 points.
+- Add future events areae to shw the upcoming. - 4 points.
 
-Total : 31 points.
+Total 28 points.
 
 ##Team members for this iteration:
 
