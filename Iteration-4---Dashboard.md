@@ -100,6 +100,7 @@ Functionality was test by the team members - [Fixed Bug](https://github.com/talg
 
 ##Client Feedback:
 - Positive reactions when they saw the dashboard.
+- They asked color maching for the graph to the dashboard. 
 
 ##Iteration Conclusion
 - The dashboard statistics functionality done with success.
