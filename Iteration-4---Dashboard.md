@@ -3,7 +3,7 @@
 |Goal|Details|
 |----|---------|
 |Statistics and details|Create boxes for statistics and details of the movement: [issue](https://github.com/talgarusi/Itorerut-Project/issues/42)<br/>1. Number of events<br/>2. Task completed in percents<br/>3. Number of registered volunteers|
-|Dashboard ToDo Lists|Create list of the top 5 ToDo lists and display their tasks status. [issue](https://github.com/talgarusi/Itorerut-Project/issues/44)|
+|Dashboard Top ToDo Lists|Create list of the top 5 ToDo lists and display their tasks status. [issue](https://github.com/talgarusi/Itorerut-Project/issues/44)|
 |Dashboard Graph|Display of completed and uncompleted tasks of the top 5 ToDo lists. [issue](https://github.com/talgarusi/Itorerut-Project/issues/41)|
 |Dashboard Event list|Create list of the upcoming events of the movement. [issue](https://github.com/talgarusi/Itorerut-Project/issues/43)|
 
@@ -42,6 +42,18 @@ Total 28 points.
 |    6     |Add future events area to show the upcoming.|5| 
 
 ###Iteration Result:
+
+####Dashboard Statistics Boxes:
+![image](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%204%20images/Boxes-final.png?raw=true)
+
+####Dashboard Top ToDo Lists:
+![image](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%204%20images/ToDo-final.png?raw=true)
+
+####Dashboard Graph:
+![image](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%204%20images/Graph-final.png?raw=true)
+
+####Dashboard Events List:
+![image](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%204%20images/EventList-final.png?raw=true)
 
 ##Accomplished points:
 
