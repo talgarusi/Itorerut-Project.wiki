@@ -60,7 +60,7 @@ Total : 27 points.
 ![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%202%20images/calendar.png)
 
 ####Build an event pop-up window for the calendar
-![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%202%20images/calendar-event-popup.png)
+![](https://raw.githubusercontent.com/talgarusi/Itorerut-Project/master/images/Iteretion%202%20images/createEventPic.jpg)
 
 
 ####integrate the events with the calendar
