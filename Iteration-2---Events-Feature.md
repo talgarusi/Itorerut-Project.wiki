@@ -75,7 +75,6 @@ Total : 27 points.
 
 ##calendar template ![](https://i.imgsafe.org/a505f53.png)
 
-##add event to calendar platform  ![](https://i.imgsafe.org/8265868.png)
 
 ##Task status:
 
