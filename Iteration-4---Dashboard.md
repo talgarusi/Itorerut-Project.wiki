@@ -43,6 +43,18 @@ Total 28 points.
 
 ###Iteration Result:
 
+##Accomplished points:
+
+- Select the design for the dashboard page (what sections we choose to put). - 4 points.  **DONE**
+- Build the page sections - mostly CSS and HTML. - 3 point.  **DONE**
+- Add the 3 boxes area including receiving data from the DB. - 5 points. **DONE**
+- Add (about 5) main undone tasks from the ToDo lists, and create functionality to calculate for the progress bar. - 7 points.  **DONE**
+- Create graphic area to show how many completed and uncompleted tasks in the to do list.  - 5 points.  **DONE**
+- Add future events area to show the upcoming. - 4 points.  **DONE**
+
+Total 28/28 points.
+
+
 ##Task status:
 
 [Task Table](https://link.link)
