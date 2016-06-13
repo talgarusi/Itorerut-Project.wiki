@@ -79,9 +79,10 @@ Total 28/28 points.
 - Re-write the iteration result wiki.
 
 ##Team Review:
-* [Review 1](https://github.com/talgarusi/Itorerut-Project/issues/45)
-* [Review 2](https://github.com/talgarusi/Itorerut-Project/issues/51)
-* [Review 3](https://github.com/talgarusi/Itorerut-Project/issues/49)
+* [Review 1](https://github.com/talgarusi/Itorerut-Project/issues/45).
+* [Review 2](https://github.com/talgarusi/Itorerut-Project/issues/51).
+* [Review 3](https://github.com/talgarusi/Itorerut-Project/issues/49).
+* [Review 4](https://github.com/talgarusi/Itorerut-Project/issues/40).
 
 ##Testing:
 * **Statistics Boxes:** Functionality for Statistics Boxes.<br/>
