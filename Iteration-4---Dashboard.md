@@ -34,9 +34,12 @@ Total 28 points.
 ####Implementation Step:
 | #        |           Title                       | Estimate Time (hours)|
 |----------|---------------------------------------|------------------|
-|    1     ||| 
-|    2     |||
-|    3     ||| 
+|    1     |Select the design for the dashboard page (what sections we choose to put)|2| 
+|    2     |Build the page sections - mostly CSS and HTML.|1|
+|    3     |Add the 3 boxes area including receiving data from the DB.|2|
+|    4     |Add (about 5) main undone tasks from the ToDo lists, and create functionality to calculate for the progress bar.|7| 
+|    5     |Create graphic area to show how many completed and uncompleted tasks in the to do list.|10| 
+|    6     |Add future events area to show the upcoming.|5| 
 
 ###Iteration Result:
 
