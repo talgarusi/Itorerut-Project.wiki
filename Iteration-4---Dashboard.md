@@ -79,6 +79,8 @@ Total 28/28 points.
 - Re-write the iteration result wiki.
 
 ##Team Review:
+* [Review 1](https://github.com/talgarusi/Itorerut-Project/issues/45)
+* [Review 2](https://github.com/talgarusi/Itorerut-Project/issues/51)
 
 ##Testing:
 
