@@ -81,8 +81,13 @@ Total 28/28 points.
 ##Team Review:
 * [Review 1](https://github.com/talgarusi/Itorerut-Project/issues/45)
 * [Review 2](https://github.com/talgarusi/Itorerut-Project/issues/51)
+* [Review 3](https://github.com/talgarusi/Itorerut-Project/issues/49)
 
 ##Testing:
+* **Statistics Boxes:** Functionality for Statistics Boxes - functionality was test by the team members [Fixed Bug](https://github.com/talgarusi/Itorerut-Project/issues/45).
+* **Top ToDo Lists:** Functionality for Top ToDo Lists - functionality was test by the team members [issue](https://github.com/talgarusi/Itorerut-Project/issues/44).
+* **Graph:** Functionality for the Graph- functionality was test by the team members [Fixed Bug](https://github.com/talgarusi/Itorerut-Project/issues/49).
+* **Events List:** Functionality for Events Lists - functionality was test by the team members [Fixed Bug](https://github.com/talgarusi/Itorerut-Project/issues/51).
 
 ##Client feedback:
 
