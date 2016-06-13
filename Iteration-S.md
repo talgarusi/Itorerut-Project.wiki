@@ -40,7 +40,7 @@ Total : 24 points.
 ##Iteration Result:
 
 ###[Link to old website](http://in-jerusalem.org/)
-###[Link to dev website](http://wake.ofirnagadi.com/)
+###[Link to new website](http://wake.ofirnagadi.com/)
 
 ####Joining form
 ![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%201%20images/pic4.png?raw=true)
@@ -52,8 +52,11 @@ Total : 24 points.
 ![](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%201%20images/pic5.png?raw=true)
 
 
+##Client Feedback:
+- Positive reactions when they saw the site.
+- The movment membres were delithed with the new web site.
 
-##Task status:
-
+##Iteration Conclusion
+- All the planned points were accomplished.
 
  
