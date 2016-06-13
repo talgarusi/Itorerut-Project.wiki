@@ -11,16 +11,25 @@
 ##Planned points:
 Points rates are between 1-10
 
-- Select the design for the dashboard page(what sections we choose to put) - 4 points.
-- Build the page sections - mostly css and html - 3 point.
-- Add the 3 boxes area including reciving data from the DB. - 5 points.
-- Add (about 5) main undone tasks from the todo list, and create functionality to calculate for the progeress bar. - 7 points.
+- Select the design for the dashboard page (what sections we choose to put). - 4 points.
+- Build the page sections - mostly CSS and HTML. - 3 point.
+- Add the 3 boxes area including receiving data from the DB. - 5 points.
+- Add (about 5) main undone tasks from the ToDo lists, and create functionality to calculate for the progress bar. - 7 points.
 - Create graphic area to show how many completed and uncompleted tasks in the to do list.  - 5 points.
-- Add future events areae to shw the upcoming. - 4 points.
+- Add future events area to show the upcoming. - 4 points.
 
 Total 28 points.
 
 ##Team members for this iteration:
+1. Ofir Nagadi.
+2. Gal Zaken.
+
+* `Select the design for the dashboard page (what sections we choose to put).`
+* `Build the page sections - mostly CSS and HTML.`
+* `Add the 3 boxes area including receiving data from the DB.`
+* `Add (about 5) main undone tasks from the ToDo lists, and create functionality to calculate for the progress bar.`
+* `Create graphic area to show how many completed and uncompleted tasks in the to do list.`
+* `Add future events area to show the upcoming.`
 
 ####Implementation Step:
 | #        |           Title                       | Estimate Time (hours)|
