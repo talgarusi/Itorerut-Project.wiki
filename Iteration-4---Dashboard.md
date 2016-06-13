@@ -7,6 +7,19 @@
 |Dashboard Graph|Display of completed and uncompleted tasks of the top 5 ToDo lists. [issue](https://github.com/talgarusi/Itorerut-Project/issues/41)|
 |Dashboard Event list|Create list of the upcoming events of the movement. [issue](https://github.com/talgarusi/Itorerut-Project/issues/43)|
 
+
+##Planned points:
+Points rates are between 1-10
+
+- Select a Todo design page(sidebar and content) - 2 points.
+- Build the main Todo page with sidebar for all the lists - 5 point.
+- Add\Remove\Edit functionality for the lists - 7 points.
+- For each list add Add\Remove\Edit functionality for tasks(sub-lists) - 7 points.
+- integrate the ToDo with DB - 5 points.
+- integrate the members(MVP) with DB - 5 points.
+
+Total : 31 points.
+
 ##Team members for this iteration:
 
 ####Implementation Step:
