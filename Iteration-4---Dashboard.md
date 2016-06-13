@@ -89,6 +89,10 @@ Total 28/28 points.
 * **Graph:** Functionality for the Graph- functionality was test by the team members [Fixed Bug](https://github.com/talgarusi/Itorerut-Project/issues/49).
 * **Events List:** Functionality for Events Lists - functionality was test by the team members [Fixed Bug](https://github.com/talgarusi/Itorerut-Project/issues/51).
 
-##Client feedback:
+##Client Feedback:
+- Positive reactions when they saw the dashboard.
 
-##Iteration Conclusion:
+##Iteration Conclusion
+- The dashboard statistics functionality done with success.
+- All the planned points were accomplished.
+- Team meeting are good for testing and user experience.
