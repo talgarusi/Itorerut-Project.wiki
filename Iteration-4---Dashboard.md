@@ -66,11 +66,22 @@ Total 28 points.
 
 Total 28/28 points.
 
+###Start-Iteration Meeting
 
-##Task status:
+- Planned points for this iteration.
+- Build the wiki iteration structure.
+- Meeting was short, all the work are well-Known to the team.
 
-[Task Table](https://link.link)
+###End-Iteration Meeting
 
-[Missions tracking on huboard](https://link.link)
+- View iteration result.
+- Testing the iteration result and open issues on bugs.
+- Re-write the iteration result wiki.
+
+##Team Review:
+
+##Testing:
 
 ##Client feedback:
+
+##Iteration Conclusion:
