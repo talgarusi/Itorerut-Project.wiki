@@ -115,3 +115,4 @@ Functionality was test by the team members - [Fixed Bug](https://github.com/talg
 - The dashboard statistics functionality done with success.
 - All the planned points were accomplished.
 - Team meeting are good for testing and user experience.
+- Posts and put request are dangers and need to validate the data before send them to the DB(Unit Test)
