@@ -6,6 +6,7 @@
 |Dashboard Top ToDo Lists|Create list of the top 5 ToDo lists and display their tasks status. [issue](https://github.com/talgarusi/Itorerut-Project/issues/44)|
 |Dashboard Graph|Display of completed and uncompleted tasks of the top 5 ToDo lists. [issue](https://github.com/talgarusi/Itorerut-Project/issues/41)|
 |Dashboard Event list|Create list of the upcoming events of the movement. [issue](https://github.com/talgarusi/Itorerut-Project/issues/43)|
+|Server Unit test|Unit test for the validation module, which validate if the server can insert\update object to the DB [issue](https://github.com/talgarusi/Itorerut-Project/issues/54)|
 
 
 ##Planned points:
@@ -17,8 +18,9 @@ Points rates are between 1-10
 - Add (about 5) main undone tasks from the ToDo lists, and create functionality to calculate for the progress bar. - 7 points.
 - Create graphic area to show how many completed and uncompleted tasks in the to do list.  - 5 points.
 - Add future events area to show the upcoming. - 4 points.
+- Server Unit test. - 10 points
 
-Total 28 points.
+Total 38 points.
 
 ##Team members for this iteration:
 1. Ofir Nagadi.
@@ -30,6 +32,7 @@ Total 28 points.
 * `Add (about 5) main undone tasks from the ToDo lists, and create functionality to calculate for the progress bar.`
 * `Create graphic area to show how many completed and uncompleted tasks in the to do list.`
 * `Add future events area to show the upcoming.`
+* `Add unit test for the server put\post requests.`
 
 ####Implementation Step:
 | #        |           Title                       | Estimate Time (hours)|
@@ -40,6 +43,7 @@ Total 28 points.
 |    4     |Add (about 5) main undone tasks from the ToDo lists, and create functionality to calculate for the progress bar.|7| 
 |    5     |Create graphic area to show how many completed and uncompleted tasks in the to do list.|10| 
 |    6     |Add future events area to show the upcoming.|5| 
+|    7     |Add unit test for the server put\post requests.|5| 
 
 ###Iteration Result:
 
@@ -55,6 +59,9 @@ Total 28 points.
 ####Dashboard Events List:
 ![image](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%204%20images/EventList-final.png?raw=true)
 
+####Server unit test:
+![image]()
+
 ##Accomplished points:
 
 - Select the design for the dashboard page (what sections we choose to put). - 4 points.  **DONE**
@@ -63,8 +70,9 @@ Total 28 points.
 - Add (about 5) main undone tasks from the ToDo lists, and create functionality to calculate for the progress bar. - 7 points.  **DONE**
 - Create graphic area to show how many completed and uncompleted tasks in the to do list.  - 5 points.  **DONE**
 - Add future events area to show the upcoming. - 4 points.  **DONE**
+- Server Unit test. - 10 points. **DONE**
 
-Total 28/28 points.
+Total 38/38 points.
 
 ###Start-Iteration Meeting
 
