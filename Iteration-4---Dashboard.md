@@ -105,6 +105,8 @@ Functionality was test by the team members - [Fixed Bug](https://github.com/talg
 * **Events List:** Functionality for Events Lists.<br/>
 Functionality was test by the team members - [Fixed Bug](https://github.com/talgarusi/Itorerut-Project/issues/51).
 
+##Testing:
+Server Unit Test - [see issue](https://github.com/talgarusi/Itorerut-Project/issues/54)
 
 ##Client Feedback:
 - Positive reactions when they saw the dashboard.
