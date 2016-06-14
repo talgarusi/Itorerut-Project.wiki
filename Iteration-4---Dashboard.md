@@ -59,8 +59,8 @@ Total 38 points.
 ####Dashboard Events List:
 ![image](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%204%20images/EventList-final.png?raw=true)
 
-####Server unit test:
-![image]()
+####Server Unit Test:
+![image](https://github.com/talgarusi/Itorerut-Project/blob/master/images/Iteretion%204%20images/UnitTest.png?raw=true)
 
 ##Accomplished points:
 
@@ -91,6 +91,7 @@ Total 38/38 points.
 * [Review 2](https://github.com/talgarusi/Itorerut-Project/issues/51).
 * [Review 3](https://github.com/talgarusi/Itorerut-Project/issues/49).
 * [Review 4](https://github.com/talgarusi/Itorerut-Project/issues/40).
+* [Review 5](https://github.com/talgarusi/Itorerut-Project/issues/54).
 
 ##Testing:
 * **Statistics Boxes:** Functionality for Statistics Boxes.<br/>
@@ -105,11 +106,11 @@ Functionality was test by the team members - [Fixed Bug](https://github.com/talg
 * **Events List:** Functionality for Events Lists.<br/>
 Functionality was test by the team members - [Fixed Bug](https://github.com/talgarusi/Itorerut-Project/issues/51).
 
-* **Server Unit Test:** add\update new contact\list\event were tested [see issue](https://github.com/talgarusi/Itorerut-Project/issues/54)
+* **Server Unit Test:** add\update new contact\list\event were tested - [Issue](https://github.com/talgarusi/Itorerut-Project/issues/54).
 
 ##Client Feedback:
 - Positive reactions when they saw the dashboard.
-- They asked color maching for the graph according to the dashboard colors. 
+- They asked color matching for the graph according to the dashboard colors. 
 
 ##Iteration Conclusion
 - The dashboard statistics functionality done with success.
