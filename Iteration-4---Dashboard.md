@@ -113,6 +113,7 @@ Functionality was test by the team members - [Fixed Bug](https://github.com/talg
 - They asked color matching for the graph according to the dashboard colors. 
 
 ##Iteration Conclusion
+#[Project Summary](https://github.com/talgarusi/Itorerut-Project/blob/master/Project-Summary/project%20summary.docx?raw=true)
 - The dashboard statistics functionality done with success.
 - All the planned points were accomplished.
 - Team meeting are good for testing and user experience.
