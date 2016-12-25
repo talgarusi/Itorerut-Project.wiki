@@ -1,4 +1,4 @@
-* [Home]
+
 * Materials
   * [Project Inception](https://github.com/talgarusi/Itorerut-Project/wiki/Project-Inception-Planning-Page)
 * Iterations
