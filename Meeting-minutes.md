@@ -1,5 +1,5 @@
-| Date   | Time     | Subject     | Location   | Attendance   |
-| ------ | :------: | --------- | ---------- | ----------   |
+| Date   | Time     | Subject     | Location   |
+| ------ | :------: | ----------- | ---------- |
 | Wed Jul 27, 2016 | 2:00pm – 3:00pm   | Kick off meeting with Assaf  | Azrieli - College of Engineering |
 | Sun Nov 6, 2016  | 11:00pm – 12:00am | Kick off submission          | Web submission                   |
 | Mon Nov 7, 2016  | 9:00am – 10:00am  | 1:1 Assaf\Shon               | Azrieli - College of Engineering |
